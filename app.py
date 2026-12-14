@@ -23,6 +23,13 @@ def status():
         "status": "success"
     }), 200
 
+    @app.route("/login")
+def login():
+    return jsonify({
+        "message": "Login endpoint working",
+        "status": "success"
+    }), 200
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
 
